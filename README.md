@@ -2,6 +2,8 @@
 
 Barre de sous-titres en direct **anglais → français** (et transcription directe français / anglais) pour Windows 11 (**WinUI 3 / .NET 10**), conçue à l'identique de *Sous-titres en direct* de Windows 11 — 100 % locale et gratuite sur GPU (Vulkan).
 
+![Sous-titres](apercu.png)
+
 ## Installation (PC Windows 11 vierge)
 
 Télécharger et lancer **`Sous-titres-Setup-2.2.0.exe`** depuis les [Releases GitHub](https://github.com/yoyo1306/Sous-titres/releases) :
